@@ -1,8 +1,4 @@
-//------------------------------------
-// StoryEventScripts.cs
-//
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+// Copyright © MEECreate. All rights reserved.
 using System;
 using System.Text;
 using System.Threading;

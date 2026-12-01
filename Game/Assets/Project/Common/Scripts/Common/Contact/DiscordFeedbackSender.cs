@@ -1,8 +1,4 @@
-﻿//------------------------------------
-// DiscordFeedbackSender.cs
-// 
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+﻿// Copyright © MEECreate. All rights reserved.
 using Cysharp.Threading.Tasks;
 using System.Text;
 using UnityEngine;

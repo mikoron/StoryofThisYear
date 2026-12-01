@@ -1,8 +1,4 @@
-﻿//------------------------------------
-// BootMenuManager.cs
-// 
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+﻿// Copyright © MEECreate. All rights reserved.
 using TMPro;
 using UnityEngine;
 

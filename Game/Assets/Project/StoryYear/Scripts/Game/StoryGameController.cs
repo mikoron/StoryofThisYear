@@ -1,8 +1,4 @@
-//------------------------------------
-// StoryGameController.cs
-//
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+// Copyright © MEECreate. All rights reserved.
 using System.Collections.Generic;
 using System.Threading;
 using System.Threading.Tasks;

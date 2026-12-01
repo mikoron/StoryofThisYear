@@ -1,8 +1,4 @@
-﻿//------------------------------------
-// ForceRootSceneLoader.cs
-// 
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+﻿// Copyright © MEECreate. All rights reserved.
 #if UNITY_EDITOR
 using UnityEngine;
 using UnityEditor;

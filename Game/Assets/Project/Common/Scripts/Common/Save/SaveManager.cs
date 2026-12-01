@@ -1,8 +1,4 @@
-﻿//------------------------------------
-// SaveManager.cs
-// 
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+﻿// Copyright © MEECreate. All rights reserved.
 using Cysharp.Threading.Tasks;
 #if USE_STEAM
 using Steamworks;

@@ -1,8 +1,4 @@
-//------------------------------------
-// StoryData.cs
-//
-// Copyright © 2026 MEECreate All right reserved.
-//------------------------------------
+// Copyright © MEECreate. All rights reserved.
 using System;
 using System.Collections.Generic;
 
