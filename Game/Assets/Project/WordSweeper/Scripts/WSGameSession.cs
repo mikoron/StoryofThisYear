@@ -41,7 +41,7 @@ public sealed class WSGameSession
     public int TotalAnswers { get; private set; }
     public float Accuracy => TotalAnswers == 0 ? 0 : 100f * CorrectAnswers / TotalAnswers;
     public int Lives { get; private set; } = InitialLives;
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
     // リトライ時も保持する、検証専用のライフ切れ無視設定。
     public bool DebugIgnoreLifeDepleted { get; set; }
 
@@ -168,7 +168,7 @@ public sealed class WSGameSession
             // 地雷と解答回数切れはどちらもダメージ。地雷数のみ区別する。
             bool consumeLife = true;
 
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
             consumeLife = !DebugIgnoreLifeDepleted;
 #endif
             // デバッグ設定が有効なら、ライフを消費しない。

@@ -16,7 +16,7 @@ public class ChangeScene : MonoBehaviour
     private void Awake()
     {
         // より安全な取得方法（シーン内に1つだけある前提）
-        rootSceneManager = FindFirstObjectByType<RootSceneManager>(); 
+        rootSceneManager = FindAnyObjectByType<RootSceneManager>(); 
 
         if(rootSceneManager == null)
         {

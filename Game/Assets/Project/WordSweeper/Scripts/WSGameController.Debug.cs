@@ -7,7 +7,7 @@ using UnityEngine;
 /// </summary>
 public partial class WSGameController
 {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
     [SerializeField] private bool showDebugGUI = false;
 
     // 画面確認用のサンプル結果。通常の終了演出を経由せず表示する。

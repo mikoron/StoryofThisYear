@@ -102,7 +102,7 @@ public sealed partial class WSGameController : MonoBehaviour
         yield return null;
         if(Session.State == WSGameState.Title)
         {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
             // GUIを表示する場合だけ、デバッグの開始ボタンを待つ。
             if(showDebugGUI && !IsTutorial) yield break;
 

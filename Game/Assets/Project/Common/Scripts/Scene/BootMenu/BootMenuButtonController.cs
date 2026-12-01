@@ -13,7 +13,7 @@ public class BootMenuButtonController : MonoBehaviour
 
     private void Start()
     {
-        rootSceneManager = FindFirstObjectByType<RootSceneManager>();
+        rootSceneManager = FindAnyObjectByType<RootSceneManager>();
 
         if (rootSceneManager == null)
         {

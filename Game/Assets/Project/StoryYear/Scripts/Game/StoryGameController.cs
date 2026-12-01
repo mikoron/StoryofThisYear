@@ -281,7 +281,7 @@ namespace StoryYear.Game
 
         private static void GoToTitle()
         {
-            var root = FindFirstObjectByType<RootSceneManager>();
+            var root = FindAnyObjectByType<RootSceneManager>();
             if(root != null) root.LoadScene(eSceneType.TITLE);
             else UnityEngine.SceneManagement.SceneManager.LoadScene("TitleScene");
         }

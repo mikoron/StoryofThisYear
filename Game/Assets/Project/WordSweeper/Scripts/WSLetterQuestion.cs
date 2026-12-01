@@ -457,7 +457,7 @@ public sealed class WSLetterQuestion : MonoBehaviour
 
         CurrentQuestion = questions[session.CompletedQuestions];
         currentAnswer = Normalize(CurrentQuestion.Character);
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
         // 撮影・動作確認用。画面内には出さず、問題の切り替え時だけログに残す。
         string readings = CurrentQuestion.ResultReadings;
         if(string.IsNullOrWhiteSpace(readings))

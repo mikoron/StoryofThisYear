@@ -100,7 +100,7 @@ public sealed class WSTimePlate : MonoBehaviour
 
         bool advanced = displayedSeconds >= 0 && seconds < displayedSeconds;
         displayedSeconds = seconds;
-        remainingTimeText.SetText("{0}:{1:00}", seconds / 60, seconds % 60);
+        remainingTimeText.SetText("{0}:{1:00}", (float)(seconds / 60), (float)(seconds % 60));
         Color color = restColor;
         if(seconds <= warningSeconds)
         {

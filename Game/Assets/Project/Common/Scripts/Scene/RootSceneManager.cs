@@ -18,7 +18,7 @@ public class RootSceneManager : MonoBehaviour
             if (_instance == null)
             {
                 // シーン内からEffectManagerを探す
-                _instance = FindFirstObjectByType<RootSceneManager>();
+                _instance = FindAnyObjectByType<RootSceneManager>();
 
                 // 存在しない場合は新しくGameObjectを作成
                 if (_instance == null)

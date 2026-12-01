@@ -22,7 +22,7 @@ namespace StoryYear.Game
         {
             if(started) return;
             started = true;
-            var root = FindFirstObjectByType<RootSceneManager>();
+            var root = FindAnyObjectByType<RootSceneManager>();
             if(root != null) root.LoadScene(eSceneType.GAME);
             else UnityEngine.SceneManagement.SceneManager.LoadScene("GameScene");
         }
