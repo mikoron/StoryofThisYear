@@ -1,0 +1,20 @@
+{
+    "name": "StoryYear.Editor",
+    "rootNamespace": "StoryYear.Editor",
+    "references": [
+        "StoryYear.Core",
+        "StoryYear.Runtime",
+        "CustomLocalization.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

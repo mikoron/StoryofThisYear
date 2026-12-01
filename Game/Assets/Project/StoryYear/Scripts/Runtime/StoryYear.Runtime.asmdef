@@ -1,0 +1,16 @@
+{
+    "name": "StoryYear.Runtime",
+    "rootNamespace": "StoryYear",
+    "references": [
+        "StoryYear.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

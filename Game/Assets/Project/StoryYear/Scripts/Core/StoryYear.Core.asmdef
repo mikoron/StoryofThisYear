@@ -1,0 +1,16 @@
+{
+    "name": "StoryYear.Core",
+    "rootNamespace": "StoryYear.Core",
+    "references": [
+        "CustomEventScript.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

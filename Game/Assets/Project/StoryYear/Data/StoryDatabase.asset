@@ -1,0 +1,1182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c0a683e56fc88d49850e93afa7d8e15, type: 3}
+  m_Name: StoryDatabase
+  m_EditorClassIdentifier: StoryYear.Runtime::StoryYear.StoryDatabase
+  data:
+    Kanji:
+    - Kanji: "\u6311"
+      Themes:
+      - "\u6311\u6226"
+      Order: 0
+    - Kanji: "\u6226"
+      Themes:
+      - "\u6311\u6226"
+      - "\u8A66\u7DF4"
+      Order: 0
+    - Kanji: "\u5922"
+      Themes:
+      - "\u6311\u6226"
+      - "\u6210\u9577"
+      Order: 0
+    - Kanji: "\u53CB"
+      Themes:
+      - "\u53CB\u60C5"
+      Order: 0
+    - Kanji: "\u7D46"
+      Themes:
+      - "\u53CB\u60C5"
+      - "\u5BB6\u65CF"
+      Order: 0
+    - Kanji: "\u7B11"
+      Themes:
+      - "\u53CB\u60C5"
+      - "\u697D\u3057\u307F"
+      Order: 0
+    - Kanji: "\u604B"
+      Themes:
+      - "\u604B\u611B"
+      Order: 0
+    - Kanji: "\u611B"
+      Themes:
+      - "\u604B\u611B"
+      - "\u5BB6\u65CF"
+      Order: 0
+    - Kanji: "\u5BB6"
+      Themes:
+      - "\u5BB6\u65CF"
+      Order: 0
+    - Kanji: "\u751F"
+      Themes:
+      - "\u5BB6\u65CF"
+      - "\u59CB\u307E\u308A"
+      Order: 0
+    - Kanji: "\u5225"
+      Themes:
+      - "\u5225\u308C"
+      Order: 0
+    - Kanji: "\u6D99"
+      Themes:
+      - "\u5225\u308C"
+      - "\u5FC3"
+      Order: 0
+    - Kanji: "\u4F1A"
+      Themes:
+      - "\u51FA\u4F1A\u3044"
+      Order: 0
+    - Kanji: "\u7E01"
+      Themes:
+      - "\u51FA\u4F1A\u3044"
+      Order: 0
+    - Kanji: "\u59CB"
+      Themes:
+      - "\u59CB\u307E\u308A"
+      Order: 0
+    - Kanji: "\u65B0"
+      Themes:
+      - "\u59CB\u307E\u308A"
+      - "\u5909\u5316"
+      Order: 0
+    - Kanji: "\u50CD"
+      Themes:
+      - "\u4ED5\u4E8B"
+      Order: 0
+    - Kanji: "\u5FD9"
+      Themes:
+      - "\u4ED5\u4E8B"
+      Order: 0
+    - Kanji: "\u5B66"
+      Themes:
+      - "\u5B66\u3073"
+      Order: 0
+    - Kanji: "\u5065"
+      Themes:
+      - "\u5065\u5EB7"
+      Order: 0
+    - Kanji: "\u4F11"
+      Themes:
+      - "\u5065\u5EB7"
+      - "\u697D\u3057\u307F"
+      Order: 0
+    - Kanji: "\u91D1"
+      Themes:
+      - "\u304A\u91D1"
+      - "\u6311\u6226"
+      Order: 0
+    - Kanji: "\u65C5"
+      Themes:
+      - "\u65C5"
+      Order: 0
+    - Kanji: "\u8FF7"
+      Themes:
+      - "\u5FC3"
+      - "\u5909\u5316"
+      Order: 0
+    - Kanji: "\u5E78"
+      Themes:
+      - "\u5FC3"
+      - "\u5BB6\u65CF"
+      Order: 0
+    - Kanji: "\u5B89"
+      Themes:
+      - "\u5E73\u548C"
+      Order: 0
+    - Kanji: "\u707D"
+      Themes:
+      - "\u8A66\u7DF4"
+      Order: 0
+    - Kanji: "\u697D"
+      Themes:
+      - "\u697D\u3057\u307F"
+      Order: 0
+    - Kanji: "\u63A8"
+      Themes:
+      - "\u697D\u3057\u307F"
+      Order: 0
+    - Kanji: "\u5909"
+      Themes:
+      - "\u5909\u5316"
+      Order: 0
+    Themes:
+    - Name: "\u6311\u6226"
+      NearThemes:
+      - "\u6210\u9577"
+      - "\u53CB\u60C5"
+      Generic: 0
+    - Name: "\u53CB\u60C5"
+      NearThemes:
+      - "\u51FA\u4F1A\u3044"
+      - "\u6311\u6226"
+      Generic: 0
+    - Name: "\u604B\u611B"
+      NearThemes:
+      - "\u51FA\u4F1A\u3044"
+      - "\u5FC3"
+      Generic: 0
+    - Name: "\u5BB6\u65CF"
+      NearThemes:
+      - "\u5FC3"
+      - "\u5E73\u548C"
+      Generic: 0
+    - Name: "\u5225\u308C"
+      NearThemes:
+      - "\u5FC3"
+      - "\u59CB\u307E\u308A"
+      Generic: 0
+    - Name: "\u51FA\u4F1A\u3044"
+      NearThemes:
+      - "\u53CB\u60C5"
+      - "\u604B\u611B"
+      Generic: 0
+    - Name: "\u59CB\u307E\u308A"
+      NearThemes:
+      - "\u5909\u5316"
+      - "\u6311\u6226"
+      Generic: 0
+    - Name: "\u4ED5\u4E8B"
+      NearThemes:
+      - "\u6311\u6226"
+      - "\u304A\u91D1"
+      Generic: 0
+    - Name: "\u5B66\u3073"
+      NearThemes:
+      - "\u6311\u6226"
+      - "\u6210\u9577"
+      Generic: 0
+    - Name: "\u5065\u5EB7"
+      NearThemes:
+      - "\u8A66\u7DF4"
+      - "\u5E73\u548C"
+      Generic: 0
+    - Name: "\u304A\u91D1"
+      NearThemes:
+      - "\u4ED5\u4E8B"
+      Generic: 0
+    - Name: "\u65C5"
+      NearThemes:
+      - "\u51FA\u4F1A\u3044"
+      - "\u81EA\u7136"
+      Generic: 0
+    - Name: "\u5FC3"
+      NearThemes:
+      - "\u604B\u611B"
+      - "\u5BB6\u65CF"
+      Generic: 0
+    - Name: "\u81EA\u7136"
+      NearThemes:
+      - "\u65C5"
+      - "\u5E73\u548C"
+      Generic: 0
+    - Name: "\u5E73\u548C"
+      NearThemes:
+      - "\u5BB6\u65CF"
+      - "\u81EA\u7136"
+      Generic: 0
+    - Name: "\u8A66\u7DF4"
+      NearThemes:
+      - "\u6311\u6226"
+      - "\u5065\u5EB7"
+      Generic: 0
+    - Name: "\u697D\u3057\u307F"
+      NearThemes:
+      - "\u53CB\u60C5"
+      - "\u65C5"
+      Generic: 0
+    - Name: "\u6210\u9577"
+      NearThemes:
+      - "\u6311\u6226"
+      - "\u5B66\u3073"
+      Generic: 0
+    - Name: "\u5909\u5316"
+      NearThemes:
+      - "\u59CB\u307E\u308A"
+      Generic: 1
+    - Name: "\u8B0E"
+      NearThemes: []
+      Generic: 1
+    Interpretations:
+    - Id: "int_\u6311_\u53D7\u9A13"
+      Kanji: "\u6311"
+      Theme: "\u6311\u6226"
+      Title: "\u53D7\u9A13\u306B\u6311\u3080"
+      Ages:
+      - "10\u4EE3"
+      - "20\u4EE3"
+      Livings: []
+      Personalities:
+      - "\u771F\u9762\u76EE"
+      Weight: 10
+    - Id: "int_\u6311_\u8D70\u308B"
+      Kanji: "\u6311"
+      Theme: "\u6311\u6226"
+      Title: "\u8D70\u308B\u3053\u3068\u306B\u6311\u3080"
+      Ages:
+      - "30\u4EE3"
+      - "40\u4EE3"
+      - "50\u4EE3\u4EE5\u4E0A"
+      Livings: []
+      Personalities:
+      - "\u306E\u3093\u3073\u308A"
+      Weight: 10
+    - Id: "int_\u53CB_\u518D\u4F1A"
+      Kanji: "\u53CB"
+      Theme: "\u53CB\u60C5"
+      Title: "\u6614\u306E\u53CB\u9054\u3068\u4F1A\u3046"
+      Ages:
+      - "20\u4EE3"
+      - "30\u4EE3"
+      - "40\u4EE3"
+      - "50\u4EE3\u4EE5\u4E0A"
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u53CB_\u65B0\u3057\u3044\u53CB"
+      Kanji: "\u53CB"
+      Theme: "\u53CB\u60C5"
+      Title: "\u65B0\u3057\u3044\u53CB\u9054\u304C\u3067\u304D\u308B"
+      Ages: []
+      Livings:
+      - "\u3072\u3068\u308A"
+      Personalities:
+      - "\u660E\u308B\u3044"
+      Weight: 10
+    - Id: "int_\u604B_\u7247\u601D\u3044"
+      Kanji: "\u604B"
+      Theme: "\u604B\u611B"
+      Title: "\u7247\u601D\u3044\u3092\u3059\u308B"
+      Ages:
+      - "10\u4EE3"
+      - "20\u4EE3"
+      - "30\u4EE3"
+      Livings:
+      - "\u3072\u3068\u308A"
+      - "\u5BB6\u65CF\u3068"
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u604B_\u3082\u3046\u4E00\u5EA6"
+      Kanji: "\u604B"
+      Theme: "\u604B\u611B"
+      Title: "\u8EAB\u8FD1\u306A\u4EBA\u3092\u3082\u3046\u4E00\u5EA6\u597D\u304D\u306B\u306A\u308B"
+      Ages:
+      - "40\u4EE3"
+      - "50\u4EE3\u4EE5\u4E0A"
+      Livings:
+      - "\u3075\u305F\u308A"
+      - "\u5BB6\u65CF\u3068"
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u65C5_\u3072\u3068\u308A\u65C5"
+      Kanji: "\u65C5"
+      Theme: "\u65C5"
+      Title: "\u3072\u3068\u308A\u3067\u65C5\u306B\u51FA\u308B"
+      Ages: []
+      Livings:
+      - "\u3072\u3068\u308A"
+      Personalities:
+      - "\u6C17\u307E\u3050\u308C"
+      Weight: 10
+    - Id: "int_\u65C5_\u5E30\u308B"
+      Kanji: "\u65C5"
+      Theme: "\u65C5"
+      Title: "\u3075\u308B\u3055\u3068\u306B\u5E30\u308B"
+      Ages:
+      - "20\u4EE3"
+      - "30\u4EE3"
+      - "40\u4EE3"
+      - "50\u4EE3\u4EE5\u4E0A"
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u50CD_\u65B0\u3057\u3044\u8077\u5834"
+      Kanji: "\u50CD"
+      Theme: "\u4ED5\u4E8B"
+      Title: "\u65B0\u3057\u3044\u5834\u6240\u3067\u50CD\u304F"
+      Ages:
+      - "20\u4EE3"
+      - "30\u4EE3"
+      - "40\u4EE3"
+      Livings: []
+      Personalities:
+      - "\u771F\u9762\u76EE"
+      Weight: 10
+    - Id: "int_\u50CD_\u624B\u4F1D\u3044"
+      Kanji: "\u50CD"
+      Theme: "\u4ED5\u4E8B"
+      Title: "\u4EBA\u306E\u624B\u4F1D\u3044\u3092\u3059\u308B"
+      Ages:
+      - "10\u4EE3"
+      - "50\u4EE3\u4EE5\u4E0A"
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u697D_\u63A8\u3057"
+      Kanji: "\u697D"
+      Theme: "\u697D\u3057\u307F"
+      Title: "\u597D\u304D\u306A\u3082\u306E\u306B\u5922\u4E2D\u306B\u306A\u308B"
+      Ages:
+      - "10\u4EE3"
+      - "20\u4EE3"
+      - "30\u4EE3"
+      Livings: []
+      Personalities:
+      - "\u660E\u308B\u3044"
+      Weight: 10
+    - Id: "int_\u697D_\u6599\u7406"
+      Kanji: "\u697D"
+      Theme: "\u697D\u3057\u307F"
+      Title: "\u65B0\u3057\u3044\u697D\u3057\u307F\u3092\u898B\u3064\u3051\u308B"
+      Ages: []
+      Livings: []
+      Personalities:
+      - "\u306E\u3093\u3073\u308A"
+      Weight: 10
+    - Id: "int_\u6311\u6226_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u6311\u6226"
+      Title: "\u6311\u6226\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u53CB\u60C5_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u53CB\u60C5"
+      Title: "\u53CB\u60C5\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u604B\u611B_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u604B\u611B"
+      Title: "\u604B\u611B\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u65C5_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u65C5"
+      Title: "\u65C5\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u4ED5\u4E8B_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u4ED5\u4E8B"
+      Title: "\u4ED5\u4E8B\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    - Id: "int_\u697D\u3057\u307F_\u5927\u7B4B"
+      Kanji: 
+      Theme: "\u697D\u3057\u307F"
+      Title: "\u697D\u3057\u307F\u306E1\u5E74\uFF08\u30C6\u30FC\u30DE\u5171\u901A\u306E\u5927\u7B4B\uFF09"
+      Ages: []
+      Livings: []
+      Personalities: []
+      Weight: 10
+    Events:
+    - Id: "ev_\u6311_\u53D7\u9A13_01"
+      Kind: 0
+      InterpretationId: "int_\u6311_\u53D7\u9A13"
+      Seasons: 03000000
+      SuccessRate: 55
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u771F\u9762\u76EE"
+        Delta: 15
+      - Element: "\u6027\u683C"
+        Value: "\u6C17\u307E\u3050\u308C"
+        Delta: -10
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u9707\u3048\u308B\u6307\u3067\u756A\u53F7\u3092\u898B\u3064\u3051\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u5C4A\u304B\u306A\u304B\u3063\u305F\u3002\u3067\u3082\u3001\u9003\u3052\u306A\u304B\u3063\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u843D\u3061\u305F\u65E5\u306B\u3001\u53CB\u9054\u304C\u3067\u304D\u305F\u3002"
+    - Id: "ev_\u6311_\u30DE\u30E9\u30BD\u30F3_01"
+      Kind: 0
+      InterpretationId: "int_\u6311_\u8D70\u308B"
+      Seasons: 02000000
+      SuccessRate: 50
+      Modifiers:
+      - Element: "\u4F53\u529B"
+        Value: "\u3042\u308B"
+        Delta: 20
+      - Element: "\u4F53\u529B"
+        Value: "\u5F31\u3044"
+        Delta: -20
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u300142\u30AD\u30ED\u306E\u5148\u3067\u62CD\u624B\u3092\u3082\u3089\u3063\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u6298\u308A\u8FD4\u3057\u306E\u5148\u3067\u8DB3\u304C\u6B62\u307E\u3063\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u6B69\u3044\u305F\u9053\u3067\u3001\u8D70\u308B\u4EF2\u9593\u304C\u3067\u304D\u305F\u3002"
+    - Id: "ev_\u53CB_\u540C\u7A93\u4F1A_01"
+      Kind: 0
+      InterpretationId: "int_\u53CB_\u518D\u4F1A"
+      Seasons: 01000000
+      SuccessRate: 70
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u5185\u6C17"
+        Delta: -15
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u5341\u5E74\u3076\u308A\u306E\u7B11\u3044\u58F0\u3092\u805E\u3044\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u61D0\u304B\u3057\u3044\u4EBA\u304C\u3001\u5C11\u3057\u9060\u304F\u306A\u3063\u3066\u3044\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u6614\u306E\u53CB\u3068\u3001\u65B0\u3057\u3044\u7D04\u675F\u3092\u3057\u305F\u3002"
+    - Id: "ev_\u53CB_\u3068\u306A\u308A_01"
+      Kind: 0
+      InterpretationId: "int_\u53CB_\u65B0\u3057\u3044\u53CB"
+      Seasons: 00000000
+      SuccessRate: 60
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u5185\u6C17"
+        Delta: -20
+      - Element: "\u6027\u683C"
+        Value: "\u660E\u308B\u3044"
+        Delta: 15
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u3068\u306A\u308A\u306E\u4EBA\u3068\u53CB\u9054\u306B\u306A\u3063\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u4F1A\u91C8\u3060\u3051\u306E\u8DDD\u96E2\u304C\u7D9A\u3044\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u3068\u306A\u308A\u306E\u72AC\u3068\u53CB\u9054\u306B\u306A\u3063\u305F\u3002"
+    - Id: "ev_\u604B_\u544A\u767D_01"
+      Kind: 0
+      InterpretationId: "int_\u604B_\u7247\u601D\u3044"
+      Seasons: 
+      SuccessRate: 40
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u5185\u6C17"
+        Delta: -15
+      - Element: "\u6027\u683C"
+        Value: "\u660E\u308B\u3044"
+        Delta: 10
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u77ED\u3044\u8FD4\u4E8B\u306B\u3001\u80F8\u304C\u3044\u3063\u3071\u3044\u306B\u306A\u3063\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u3084\u3055\u3057\u3044\u300C\u3054\u3081\u3093\u306D\u300D\u3092\u805E\u3044\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u8A00\u3048\u306A\u304B\u3063\u305F\u8A00\u8449\u304C\u3001\u4F1A\u8A71\u306B\u306A\u3063\u305F\u3002"
+    - Id: "ev_\u604B_\u624B\u7D19_01"
+      Kind: 0
+      InterpretationId: "int_\u604B_\u3082\u3046\u4E00\u5EA6"
+      Seasons: 
+      SuccessRate: 75
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u9811\u56FA"
+        Delta: -15
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u53E4\u3044\u624B\u7D19\u304C\u3001\u3042\u308A\u304C\u3068\u3046\u3092\u8A00\u308F\u305B\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u8A00\u3048\u306A\u3044\u8A00\u8449\u3092\u3001\u5F15\u304D\u51FA\u3057\u306B\u3057\u307E\u3063\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u540C\u3058\u624B\u7D19\u3092\u3001\u3075\u305F\u308A\u3068\u3082\u6301\u3063\u3066\u3044\u305F\u3002"
+    - Id: "ev_\u65C5_\u6D77\u8FBA_01"
+      Kind: 0
+      InterpretationId: "int_\u65C5_\u3072\u3068\u308A\u65C5"
+      Seasons: 01000000
+      SuccessRate: 70
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u77E5\u3089\u306A\u3044\u753A\u306E\u5915\u713C\u3051\u3092\u898B\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u96E8\u306E\u99C5\u3067\u3001\u3072\u3068\u6669\u3092\u904E\u3054\u3057\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u3072\u3068\u308A\u3067\u6D77\u8FBA\u306E\u753A\u3078\u3002\u5E30\u308A\u306E\u96FB\u8ECA\u3067\u6CE3\u3044\u305F\u3002"
+    - Id: "ev_\u65C5_\u5E30\u7701_01"
+      Kind: 0
+      InterpretationId: "int_\u65C5_\u5E30\u308B"
+      Seasons: 03000000
+      SuccessRate: 80
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u3075\u308B\u3055\u3068\u306E\u96D1\u716E\u3092\u98DF\u3079\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u306A\u3064\u304B\u3057\u3044\u5E97\u304C\u3001\u306A\u304F\u306A\u3063\u3066\u3044\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u3075\u308B\u3055\u3068\u3067\u3001\u4ECA\u306E\u81EA\u5206\u306B\u4F1A\u3048\u305F\u3002"
+    - Id: "ev_\u50CD_\u8EE2\u8077_01"
+      Kind: 0
+      InterpretationId: "int_\u50CD_\u65B0\u3057\u3044\u8077\u5834"
+      Seasons: 00000000
+      SuccessRate: 50
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u771F\u9762\u76EE"
+        Delta: 10
+      - Element: "\u6027\u683C"
+        Value: "\u306E\u3093\u3073\u308A"
+        Delta: -5
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u306F\u3058\u3081\u3066\u300C\u52A9\u304B\u3063\u305F\u3088\u300D\u3068\u8A00\u308F\u308C\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u5E30\u308A\u9053\u304C\u3001\u9577\u304F\u611F\u3058\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u663C\u4F11\u307F\u306E\u5C06\u68CB\u3067\u3001\u8077\u5834\u306B\u306A\u3058\u3093\u3060\u3002"
+    - Id: "ev_\u50CD_\u624B\u4F1D\u3044_01"
+      Kind: 0
+      InterpretationId: "int_\u50CD_\u624B\u4F1D\u3044"
+      Seasons: 
+      SuccessRate: 65
+      Modifiers:
+      - Element: "\u4F53\u529B"
+        Value: "\u5F31\u3044"
+        Delta: -15
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u5E38\u9023\u3055\u3093\u306B\u540D\u524D\u3067\u547C\u3070\u308C\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u4E00\u9031\u9593\u3067\u3001\u30A8\u30D7\u30ED\u30F3\u3092\u8FD4\u3057\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u624B\u4F1D\u3044\u306E\u5E97\u306E\u770B\u677F\u3092\u63CF\u3044\u305F\u3002"
+    - Id: "ev_\u697D_\u30E9\u30A4\u30D6_01"
+      Kind: 0
+      InterpretationId: "int_\u697D_\u63A8\u3057"
+      Seasons: 01000000
+      SuccessRate: 45
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u5149\u306E\u6D77\u306E\u4E2D\u306B\u3044\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u753B\u9762\u306E\u5411\u3053\u3046\u306B\u624B\u3092\u632F\u3063\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u843D\u9078\u3057\u305F\u591C\u306B\u3001\u4EF2\u9593\u304C\u3067\u304D\u305F\u3002"
+    - Id: "ev_\u697D_\u6599\u7406_01"
+      Kind: 0
+      InterpretationId: "int_\u697D_\u6599\u7406"
+      Seasons: 02000000
+      SuccessRate: 60
+      Modifiers:
+      - Element: "\u6027\u683C"
+        Value: "\u6C17\u307E\u3050\u308C"
+        Delta: -10
+      SurpriseRate: 30
+      CardSuccess: "<@\u6708>\u3001\u4EBA\u306B\u3075\u308B\u307E\u3048\u308B\u4E00\u76BF\u304C\u3067\u304D\u305F\u3002"
+      CardFailure: "<@\u6708>\u3001\u6599\u7406\u306E\u672C\u306F\u3001\u4E09\u30DA\u30FC\u30B8\u3067\u6B62\u307E\u3063\u305F\u3002"
+      CardSurprise: "<@\u6708>\u3001\u6599\u7406\u3088\u308A\u3001\u5668\u304C\u597D\u304D\u306B\u306A\u3063\u305F\u3002"
+    - Id: "arc_\u6311\u6226"
+      Kind: 1
+      InterpretationId: "int_\u6311\u6226_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "1\u5E74\u304B\u3051\u3066\u3001\u300C<@\u6F22\u5B57>\u300D\u306E\u5B57\u306B\u8FFD\u3044\u3064\u3044\u305F\u3002"
+      CardFailure: "\u5C4A\u304B\u306A\u304B\u3063\u305F1\u5E74\u3002\u3067\u3082\u3001\u305A\u3063\u3068\u300C<@\u6F22\u5B57>\u300D\u3060\u3063\u305F\u3002"
+      CardSurprise: "\u9055\u3046\u5834\u6240\u306B\u305F\u3069\u308A\u7740\u3044\u305F\u3001\u300C<@\u6F22\u5B57>\u300D\u306E1\u5E74\u3002"
+    - Id: "arc_\u53CB\u60C5"
+      Kind: 1
+      InterpretationId: "int_\u53CB\u60C5_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "\u4ECA\u5E74\u3044\u3061\u3070\u3093\u7B11\u3063\u305F\u306E\u306F\u3001\u3042\u306E\u4EBA\u306E\u96A3\u3060\u3063\u305F\u3002"
+      CardFailure: "\u9060\u304F\u306A\u3063\u3066\u3082\u3001\u5E74\u8CC0\u72B6\u306F\u66F8\u304F\u3002"
+      CardSurprise: "\u53CB\u9054\u306E\u53CB\u9054\u304C\u3001\u53CB\u9054\u306B\u306A\u3063\u305F1\u5E74\u3002"
+    - Id: "arc_\u604B\u611B"
+      Kind: 1
+      InterpretationId: "int_\u604B\u611B_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "\u3075\u305F\u308A\u3067\u3001\u8857\u306E\u706F\u308A\u3092\u898B\u305F1\u5E74\u3002"
+      CardFailure: "\u304B\u306A\u308F\u306A\u304F\u3066\u3082\u3001\u597D\u304D\u306B\u306A\u3063\u3066\u3088\u304B\u3063\u305F\u3002"
+      CardSurprise: "\u604B\u306E\u304B\u308F\u308A\u306B\u3001\u81EA\u5206\u3092\u597D\u304D\u306B\u306A\u3063\u305F\u3002"
+    - Id: "arc_\u65C5"
+      Kind: 1
+      InterpretationId: "int_\u65C5_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "\u5730\u56F3\u306B\u3001\u305F\u304F\u3055\u3093\u306E\u5370\u3092\u3064\u3051\u305F1\u5E74\u3002"
+      CardFailure: "\u9060\u304F\u3078\u306F\u884C\u3051\u306A\u304B\u3063\u305F\u3002\u5730\u56F3\u306F\u6765\u5E74\u3082\u3002"
+      CardSurprise: "\u3044\u3061\u3070\u3093\u306E\u65C5\u306F\u3001\u8FD1\u6240\u306E\u8DEF\u5730\u306B\u3042\u3063\u305F\u3002"
+    - Id: "arc_\u4ED5\u4E8B"
+      Kind: 1
+      InterpretationId: "int_\u4ED5\u4E8B_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "\u4ECA\u5E74\u306E\u4ED5\u4E8B\u3092\u3001\u5C11\u3057\u8A87\u3089\u3057\u304F\u601D\u3048\u305F\u3002"
+      CardFailure: "\u3046\u307E\u304F\u3044\u304B\u306A\u304F\u3066\u3082\u3001\u6BCE\u671D\u8D77\u304D\u305F1\u5E74\u3002"
+      CardSurprise: "\u4ED5\u4E8B\u5834\u306E\u4EBA\u305F\u3061\u304C\u3001\u597D\u304D\u306B\u306A\u3063\u305F\u3002"
+    - Id: "arc_\u697D\u3057\u307F"
+      Kind: 1
+      InterpretationId: "int_\u697D\u3057\u307F_\u5927\u7B4B"
+      Seasons: 
+      SuccessRate: 50
+      Modifiers: []
+      SurpriseRate: 30
+      CardSuccess: "\u697D\u3057\u304B\u3063\u305F\u3053\u3068\u3070\u304B\u308A\u306E1\u5E74\u3002"
+      CardFailure: "\u697D\u3057\u307F\u306F\u3001\u6765\u5E74\u306B\u53D6\u3063\u3066\u304A\u304F\u3002"
+      CardSurprise: "\u3044\u3061\u3070\u3093\u306E\u697D\u3057\u307F\u306F\u3001\u4E88\u5B9A\u306E\u5916\u306B\u3042\u3063\u305F\u3002"
+    Pages:
+    - PartId: "ev_\u6311_\u53D7\u9A13_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u673A\u306B\u5411\u304B\u3046\u6642\u9593\u304C\u5897\u3048\u305F\u3002\u300C\u3084\u3063\u3066\u307F\u308B\u300D\u3068\u3001\u5C0F\u3055\u304F\u3064\u3076\u3084\u3044\u3066\u3002"
+    - PartId: "ev_\u6311_\u53D7\u9A13_01"
+      Scene: "\u6210\u529F"
+      Text: "\u63B2\u793A\u677F\u306E\u524D\u3067\u3001\u81EA\u5206\u306E\u756A\u53F7\u3092\u4E09\u56DE\u305F\u3057\u304B\u3081\u305F\u3002"
+    - PartId: "ev_\u6311_\u53D7\u9A13_01"
+      Scene: "\u5931\u6557"
+      Text: "\u756A\u53F7\u306F\u3001\u306A\u304B\u3063\u305F\u3002\u5E30\u308A\u9053\u306E\u7A7A\u304C\u3001\u3084\u3051\u306B\u9752\u304B\u3063\u305F\u3002"
+    - PartId: "ev_\u6311_\u53D7\u9A13_01"
+      Scene: "\u610F\u5916"
+      Text: "\u756A\u53F7\u306F\u306A\u304B\u3063\u305F\u3002\u3067\u3082\u3001\u540C\u3058\u9854\u3092\u3057\u305F\u96A3\u306E\u5B50\u3068\u3001\u306A\u305C\u304B\u7B11\u3044\u5408\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u6311_\u30DE\u30E9\u30BD\u30F3_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u753A\u306E\u5E02\u6C11\u30DE\u30E9\u30BD\u30F3\u306B\u7533\u3057\u8FBC\u3093\u3060\u3002\u671D\u306E\u5DDD\u6CBF\u3044\u3092\u8D70\u308B\u65E5\u304C\u5897\u3048\u3066\u3044\u304F\u3002"
+    - PartId: "ev_\u6311_\u30DE\u30E9\u30BD\u30F3_01"
+      Scene: "\u6210\u529F"
+      Text: "\u30B4\u30FC\u30EB\u306E\u5411\u3053\u3046\u3067\u3001\u77E5\u3089\u306A\u3044\u4EBA\u304C\u62CD\u624B\u3092\u304F\u308C\u305F\u3002"
+    - PartId: "ev_\u6311_\u30DE\u30E9\u30BD\u30F3_01"
+      Scene: "\u5931\u6557"
+      Text: "\u8DB3\u304C\u6B62\u307E\u3063\u305F\u306E\u306F\u3001\u6298\u308A\u8FD4\u3057\u306E\u5C11\u3057\u5148\u3060\u3063\u305F\u3002"
+    - PartId: "ev_\u6311_\u30DE\u30E9\u30BD\u30F3_01"
+      Scene: "\u610F\u5916"
+      Text: "\u9014\u4E2D\u3067\u6B69\u3044\u305F\u3002\u4E26\u3093\u3067\u6B69\u3044\u305F\u4EBA\u3068\u3001\u6C17\u3065\u3051\u3070\u6765\u5E74\u306E\u7D04\u675F\u3092\u3057\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u53CB_\u540C\u7A93\u4F1A_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u53E4\u3044\u53CB\u4EBA\u304B\u3089\u3001\u4E45\u3057\u3076\u308A\u306B\u9023\u7D61\u304C\u6765\u305F\u3002\u5F85\u3061\u5408\u308F\u305B\u306E\u99C5\u3067\u3001\u3042\u306A\u305F\u306F\u5C11\u3057\u7DCA\u5F35\u3057\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u53CB_\u540C\u7A93\u4F1A_01"
+      Scene: "\u6210\u529F"
+      Text: "\u8A71\u3057\u306F\u3058\u3081\u305F\u3089\u3001\u5341\u5E74\u306A\u3093\u3066\u3059\u3050\u306B\u7E2E\u307E\u3063\u305F\u3002"
+    - PartId: "ev_\u53CB_\u540C\u7A93\u4F1A_01"
+      Scene: "\u5931\u6557"
+      Text: "\u7B11\u3044\u5408\u3063\u305F\u3051\u308C\u3069\u3001\u3069\u3053\u304B\u9060\u304B\u3063\u305F\u3002\u6642\u9593\u306F\u3001\u3061\u3083\u3093\u3068\u6D41\u308C\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u53CB_\u540C\u7A93\u4F1A_01"
+      Scene: "\u610F\u5916"
+      Text: "\u601D\u3044\u51FA\u8A71\u3088\u308A\u3001\u3053\u308C\u304B\u3089\u306E\u8A71\u3067\u76DB\u308A\u4E0A\u304C\u3063\u305F\u3002"
+    - PartId: "ev_\u53CB_\u3068\u306A\u308A_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3068\u306A\u308A\u306B\u3001\u65B0\u3057\u3044\u4EBA\u304C\u8D8A\u3057\u3066\u304D\u305F\u3002\u3042\u306A\u305F\u306E\u3042\u3044\u3055\u3064\u306E\u58F0\u306F\u3001\u601D\u3063\u305F\u3088\u308A\u5C0F\u3055\u304B\u3063\u305F\u3002"
+    - PartId: "ev_\u53CB_\u3068\u306A\u308A_01"
+      Scene: "\u6210\u529F"
+      Text: "\u6C17\u3065\u3051\u3070\u3001\u304A\u3059\u305D\u5206\u3051\u3092\u6301\u3063\u3066\u3044\u304F\u4EF2\u306B\u306A\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u53CB_\u3068\u306A\u308A_01"
+      Scene: "\u5931\u6557"
+      Text: "\u4F1A\u3048\u3070\u4F1A\u91C8\u3092\u3059\u308B\u3002\u305D\u308C\u4EE5\u4E0A\u306B\u306F\u3001\u306A\u3089\u306A\u304B\u3063\u305F\u3002"
+    - PartId: "ev_\u53CB_\u3068\u306A\u308A_01"
+      Scene: "\u610F\u5916"
+      Text: "\u4EF2\u826F\u304F\u306A\u3063\u305F\u306E\u306F\u3001\u305D\u306E\u4EBA\u306E\u98FC\u3063\u3066\u3044\u308B\u72AC\u306E\u65B9\u3060\u3063\u305F\u3002"
+    - PartId: "ev_\u604B_\u544A\u767D_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u3042\u308B\u4EBA\u306E\u3053\u3068\u3070\u304B\u308A\u8003\u3048\u3066\u3044\u305F\u3002\u8A00\u3046\u306A\u3089\u3001\u4ECA\u65E5\u3057\u304B\u306A\u3044\u3002"
+    - PartId: "ev_\u604B_\u544A\u767D_01"
+      Scene: "\u6210\u529F"
+      Text: "\u8FD4\u4E8B\u306F\u3001\u601D\u3063\u3066\u3044\u305F\u3088\u308A\u77ED\u304F\u3066\u3001\u601D\u3063\u3066\u3044\u305F\u3088\u308A\u5B09\u3057\u304B\u3063\u305F\u3002"
+    - PartId: "ev_\u604B_\u544A\u767D_01"
+      Scene: "\u5931\u6557"
+      Text: "\u300C\u3054\u3081\u3093\u306D\u300D\u3002\u305D\u306E\u58F0\u306F\u3001\u3084\u3055\u3057\u304B\u3063\u305F\u3002"
+    - PartId: "ev_\u604B_\u544A\u767D_01"
+      Scene: "\u610F\u5916"
+      Text: "\u8A00\u3048\u306A\u304B\u3063\u305F\u3002\u3067\u3082\u3001\u305D\u306E\u65E5\u304B\u3089\u5C11\u3057\u3060\u3051\u8A71\u305B\u308B\u3088\u3046\u306B\u306A\u3063\u305F\u3002"
+    - PartId: "ev_\u604B_\u624B\u7D19_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u5F15\u304D\u51FA\u3057\u306E\u5965\u304B\u3089\u3001\u6614\u306E\u624B\u7D19\u304C\u51FA\u3066\u304D\u305F\u3002\u8AAD\u307F\u8FD4\u3059\u3046\u3061\u306B\u3001\u3042\u306A\u305F\u306F\u5C11\u3057\u7B11\u3063\u3066\u3057\u307E\u3063\u305F\u3002"
+    - PartId: "ev_\u604B_\u624B\u7D19_01"
+      Scene: "\u6210\u529F"
+      Text: "\u305D\u306E\u591C\u3001\u4E45\u3057\u3076\u308A\u306B\u3001\u3042\u308A\u304C\u3068\u3046\u3068\u8A00\u3048\u305F\u3002"
+    - PartId: "ev_\u604B_\u624B\u7D19_01"
+      Scene: "\u5931\u6557"
+      Text: "\u7167\u308C\u304F\u3055\u304F\u3066\u3001\u624B\u7D19\u306F\u307E\u305F\u5F15\u304D\u51FA\u3057\u306B\u623B\u3057\u305F\u3002"
+    - PartId: "ev_\u604B_\u624B\u7D19_01"
+      Scene: "\u610F\u5916"
+      Text: "\u624B\u7D19\u306E\u8A71\u3092\u3057\u305F\u3089\u3001\u76F8\u624B\u3082\u540C\u3058\u624B\u7D19\u3092\u5927\u4E8B\u306B\u6301\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u65C5_\u6D77\u8FBA_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u884C\u304D\u5148\u3092\u6C7A\u3081\u305A\u306B\u96FB\u8ECA\u306B\u4E57\u3063\u305F\u3002\u7A93\u306E\u5916\u306B\u6D77\u304C\u898B\u3048\u305F\u306E\u3067\u3001\u305D\u3053\u3067\u964D\u308A\u305F\u3002"
+    - PartId: "ev_\u65C5_\u6D77\u8FBA_01"
+      Scene: "\u6210\u529F"
+      Text: "\u77E5\u3089\u306A\u3044\u753A\u306E\u5915\u713C\u3051\u3092\u3001\u305A\u3063\u3068\u899A\u3048\u3066\u3044\u3088\u3046\u3068\u601D\u3063\u305F\u3002"
+    - PartId: "ev_\u65C5_\u6D77\u8FBA_01"
+      Scene: "\u5931\u6557"
+      Text: "\u96E8\u306B\u964D\u3089\u308C\u3066\u3001\u99C5\u306E\u5F85\u5408\u5BA4\u3067\u591C\u3092\u904E\u3054\u3057\u305F\u3002"
+    - PartId: "ev_\u65C5_\u6D77\u8FBA_01"
+      Scene: "\u610F\u5916"
+      Text: "\u5E30\u308A\u306E\u96FB\u8ECA\u3067\u3001\u306A\u305C\u304B\u5C11\u3057\u6CE3\u3044\u305F\u3002"
+    - PartId: "ev_\u65C5_\u5E30\u7701_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u4E45\u3057\u3076\u308A\u306B\u3075\u308B\u3055\u3068\u3078\u5411\u304B\u3063\u305F\u3002\u99C5\u524D\u306E\u666F\u8272\u306F\u3001\u5C11\u3057\u3060\u3051\u5909\u308F\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u65C5_\u5E30\u7701_01"
+      Scene: "\u6210\u529F"
+      Text: "\u5909\u308F\u3089\u306A\u3044\u5473\u306E\u96D1\u716E\u306B\u3001\u80A9\u306E\u529B\u304C\u629C\u3051\u305F\u3002"
+    - PartId: "ev_\u65C5_\u5E30\u7701_01"
+      Scene: "\u5931\u6557"
+      Text: "\u306A\u3064\u304B\u3057\u3044\u5E97\u306F\u3001\u3082\u3046\u9589\u307E\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u65C5_\u5E30\u7701_01"
+      Scene: "\u610F\u5916"
+      Text: "\u6614\u306E\u3042\u306A\u305F\u3092\u77E5\u308B\u4EBA\u306B\u4F1A\u3063\u3066\u3001\u4ECA\u306E\u81EA\u5206\u3092\u5C11\u3057\u597D\u304D\u306B\u306A\u3063\u305F\u3002"
+    - PartId: "ev_\u50CD_\u8EE2\u8077_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u65B0\u3057\u3044\u8077\u5834\u306E\u6249\u3092\u958B\u3051\u305F\u3002\u540D\u524D\u3092\u899A\u3048\u308B\u3060\u3051\u3067\u3001\u4E00\u65E5\u304C\u7D42\u308F\u3063\u305F\u3002"
+    - PartId: "ev_\u50CD_\u8EE2\u8077_01"
+      Scene: "\u6210\u529F"
+      Text: "\u300C\u52A9\u304B\u3063\u305F\u3088\u300D\u3002\u306F\u3058\u3081\u3066\u305D\u3046\u8A00\u308F\u308C\u305F\u65E5\u3092\u3001\u5FD8\u308C\u306A\u3044\u3002"
+    - PartId: "ev_\u50CD_\u8EE2\u8077_01"
+      Scene: "\u5931\u6557"
+      Text: "\u3046\u307E\u304F\u3044\u304B\u306A\u3044\u65E5\u304C\u7D9A\u3044\u3066\u3001\u5E30\u308A\u9053\u304C\u9577\u304F\u611F\u3058\u305F\u3002"
+    - PartId: "ev_\u50CD_\u8EE2\u8077_01"
+      Scene: "\u610F\u5916"
+      Text: "\u4ED5\u4E8B\u3088\u308A\u5148\u306B\u3001\u663C\u4F11\u307F\u306E\u5C06\u68CB\u3067\u4E00\u76EE\u7F6E\u304B\u308C\u305F\u3002"
+    - PartId: "ev_\u50CD_\u624B\u4F1D\u3044_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u8FD1\u6240\u306E\u5E97\u304C\u3001\u4EBA\u624B\u304C\u8DB3\u308A\u306A\u3044\u3089\u3057\u3044\u3002\u3042\u306A\u305F\u306F\u3001\u5C11\u3057\u3060\u3051\u624B\u4F1D\u3046\u3053\u3068\u306B\u3057\u305F\u3002"
+    - PartId: "ev_\u50CD_\u624B\u4F1D\u3044_01"
+      Scene: "\u6210\u529F"
+      Text: "\u6C17\u3065\u3051\u3070\u3001\u5E38\u9023\u3055\u3093\u306B\u540D\u524D\u3067\u547C\u3070\u308C\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u50CD_\u624B\u4F1D\u3044_01"
+      Scene: "\u5931\u6557"
+      Text: "\u8170\u3092\u75DB\u3081\u3066\u3001\u4E00\u9031\u9593\u3067\u30A8\u30D7\u30ED\u30F3\u3092\u8FD4\u3057\u305F\u3002"
+    - PartId: "ev_\u50CD_\u624B\u4F1D\u3044_01"
+      Scene: "\u610F\u5916"
+      Text: "\u624B\u4F1D\u3044\u306E\u306F\u305A\u304C\u3001\u770B\u677F\u306E\u30C7\u30B6\u30A4\u30F3\u307E\u3067\u4EFB\u3055\u308C\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u697D_\u30E9\u30A4\u30D6_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u30B9\u30DE\u30DB\u306E\u753B\u9762\u3092\u4F55\u5EA6\u3082\u66F4\u65B0\u3057\u3066\u3044\u305F\u3002\u30E9\u30A4\u30D6\u306E\u62BD\u9078\u306E\u7D50\u679C\u304C\u51FA\u308B\u65E5\u3060\u3063\u305F\u3002"
+    - PartId: "ev_\u697D_\u30E9\u30A4\u30D6_01"
+      Scene: "\u6210\u529F"
+      Text: "\u5F53\u65E5\u3001\u5BA2\u5E2D\u306E\u5149\u306E\u6D77\u306E\u4E2D\u3067\u3001\u3042\u306A\u305F\u3082\u5149\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u697D_\u30E9\u30A4\u30D6_01"
+      Scene: "\u5931\u6557"
+      Text: "\u843D\u9078\u3002\u914D\u4FE1\u306E\u753B\u9762\u306B\u5411\u304B\u3063\u3066\u3001\u3072\u3068\u308A\u3067\u624B\u3092\u632F\u3063\u305F\u3002"
+    - PartId: "ev_\u697D_\u30E9\u30A4\u30D6_01"
+      Scene: "\u610F\u5916"
+      Text: "\u843D\u9078\u3057\u305F\u3002\u3067\u3082\u3001\u540C\u3058\u304F\u843D\u3061\u305F\u4EBA\u305F\u3061\u3068\u3001\u306A\u305C\u304B\u671D\u307E\u3067\u8A9E\u308A\u660E\u304B\u3057\u305F\u3002"
+    - PartId: "ev_\u697D_\u6599\u7406_01"
+      Scene: "\u5C0E\u5165"
+      Text: "<@\u6708>\u3002\u3042\u306A\u305F\u306F\u3001\u306A\u3093\u3068\u306A\u304F\u6599\u7406\u306E\u672C\u3092\u8CB7\u3063\u305F\u3002\u6700\u521D\u306E\u4E00\u76BF\u306F\u3001\u5C11\u3057\u7126\u3052\u305F\u5375\u713C\u304D\u3002"
+    - PartId: "ev_\u697D_\u6599\u7406_01"
+      Scene: "\u6210\u529F"
+      Text: "\u79CB\u304C\u6DF1\u307E\u308B\u3053\u308D\u306B\u306F\u3001\u4EBA\u306B\u3075\u308B\u307E\u3048\u308B\u4E00\u76BF\u304C\u3067\u304D\u3066\u3044\u305F\u3002"
+    - PartId: "ev_\u697D_\u6599\u7406_01"
+      Scene: "\u5931\u6557"
+      Text: "\u672C\u306F\u3001\u4E09\u30DA\u30FC\u30B8\u76EE\u304B\u3089\u5148\u304C\u304D\u308C\u3044\u306A\u307E\u307E\u3060\u3063\u305F\u3002"
+    - PartId: "ev_\u697D_\u6599\u7406_01"
+      Scene: "\u610F\u5916"
+      Text: "\u6599\u7406\u306F\u305D\u3053\u305D\u3053\u3002\u3051\u308C\u3069\u3001\u5668\u3092\u96C6\u3081\u308B\u697D\u3057\u307F\u306B\u76EE\u899A\u3081\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u3042\u306A\u305F\u306F\u3001\u624B\u5E33\u306E\u6700\u521D\u306E\u30DA\u30FC\u30B8\u306B\u300C<@\u6F22\u5B57>\u300D\u3068\u66F8\u3044\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u5C0F\u3055\u306A\u4E00\u6B69\u3092\u8E0F\u307F\u51FA\u3057\u305F\u3002\u300C<@\u6F22\u5B57>\u300D\u306E\u5B57\u304C\u3001\u80CC\u4E2D\u3092\u62BC\u3057\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u601D\u3046\u3088\u3046\u306B\u3044\u304B\u306A\u3044\u65E5\u304C\u7D9A\u3044\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u305D\u308C\u3067\u3082\u7D9A\u3051\u3066\u3044\u308B\u81EA\u5206\u306B\u3001\u5C11\u3057\u9A5A\u3044\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u30021\u5E74\u524D\u306E\u81EA\u5206\u306B\u3001\u80F8\u3092\u5F35\u308C\u308B\u3068\u601D\u3063\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u76EE\u6307\u3057\u305F\u5834\u6240\u306B\u306F\u5C4A\u304B\u306A\u304B\u3063\u305F\u3002\u305D\u308C\u3067\u3082\u3001\u624B\u5E33\u306E\u300C<@\u6F22\u5B57>\u300D\u306F\u6D88\u3055\u306A\u304B\u3063\u305F\u3002"
+    - PartId: "arc_\u6311\u6226"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u76EE\u6307\u3057\u3066\u3044\u305F\u306E\u3068\u306F\u9055\u3046\u5834\u6240\u306B\u7ACB\u3063\u3066\u3044\u305F\u3002\u305D\u3053\u3082\u3001\u60AA\u304F\u306A\u304B\u3063\u305F\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u5E74\u8CC0\u72B6\u306E\u675F\u306E\u4E2D\u306B\u3001\u306A\u3064\u304B\u3057\u3044\u540D\u524D\u304C\u3042\u3063\u305F\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u305D\u306E\u4EBA\u3068\u3001\u307E\u305F\u8A71\u3059\u3088\u3046\u306B\u306A\u3063\u305F\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u3051\u3093\u304B\u3092\u3057\u305F\u3002\u7406\u7531\u306F\u3082\u3046\u3001\u601D\u3044\u51FA\u305B\u306A\u3044\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u3069\u3061\u3089\u304B\u3089\u3068\u3082\u306A\u304F\u3001\u9023\u7D61\u3092\u3057\u305F\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u3002\u4ECA\u5E74\u3044\u3061\u3070\u3093\u7B11\u3063\u305F\u306E\u306F\u3001\u3042\u306E\u4EBA\u306E\u96A3\u3060\u3063\u305F\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u307E\u305F\u5C11\u3057\u3001\u9060\u304F\u306A\u3063\u305F\u3002\u305D\u308C\u3067\u3082\u5E74\u8CC0\u72B6\u306F\u66F8\u304F\u3064\u3082\u308A\u3060\u3002"
+    - PartId: "arc_\u53CB\u60C5"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u6C17\u3065\u3051\u3070\u3001\u3042\u306E\u4EBA\u306E\u53CB\u9054\u3068\u3082\u53CB\u9054\u306B\u306A\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u521D\u8A63\u3067\u3001\u3072\u3068\u3064\u3060\u3051\u9858\u3044\u3054\u3068\u3092\u3057\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u6C17\u306B\u306A\u308B\u4EBA\u304C\u3067\u304D\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u76EE\u304C\u5408\u3046\u3060\u3051\u3067\u3001\u4E00\u65E5\u304C\u3046\u307E\u304F\u3044\u304F\u6C17\u304C\u3057\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u3053\u306E\u307E\u307E\u3067\u3044\u3044\u306E\u304B\u3001\u5C11\u3057\u8FF7\u3044\u306F\u3058\u3081\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u3002\u3075\u305F\u308A\u3067\u898B\u308B\u8857\u306E\u706F\u308A\u306F\u3001\u53BB\u5E74\u3088\u308A\u3042\u305F\u305F\u304B\u304B\u3063\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u9858\u3044\u306F\u3001\u304B\u306A\u308F\u306A\u304B\u3063\u305F\u3002\u305D\u308C\u3067\u3082\u3001\u597D\u304D\u306B\u306A\u3063\u3066\u3088\u304B\u3063\u305F\u3002"
+    - PartId: "arc_\u604B\u611B"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u604B\u306F\u5B9F\u3089\u306A\u304B\u3063\u305F\u3002\u304B\u308F\u308A\u306B\u3001\u81EA\u5206\u306E\u3053\u3068\u304C\u5C11\u3057\u597D\u304D\u306B\u306A\u3063\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u3042\u306A\u305F\u306F\u3001\u65E5\u672C\u5730\u56F3\u3092\u58C1\u306B\u8CBC\u3063\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u6700\u521D\u306E\u65C5\u306B\u51FA\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u5730\u56F3\u306B\u3001\u5370\u304C\u3072\u3068\u3064\u5897\u3048\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u65C5\u5148\u3067\u3001\u5E30\u308B\u5834\u6240\u306E\u3053\u3068\u3092\u8003\u3048\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u3002\u5730\u56F3\u306E\u5370\u306F\u3001\u601D\u3063\u3066\u3044\u305F\u3088\u308A\u591A\u304F\u306A\u3063\u305F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u7D50\u5C40\u3001\u9060\u304F\u306B\u306F\u884C\u3051\u306A\u304B\u3063\u305F\u3002\u5730\u56F3\u306F\u3001\u6765\u5E74\u3082\u8CBC\u3063\u3066\u304A\u304F\u3002"
+    - PartId: "arc_\u65C5"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u3044\u3061\u3070\u3093\u306E\u65C5\u306F\u3001\u8FD1\u6240\u306E\u77E5\u3089\u306A\u3044\u8DEF\u5730\u3060\u3063\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u4ECA\u5E74\u3053\u305D\u306F\u3001\u3068\u3042\u306A\u305F\u306F\u601D\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u65B0\u3057\u3044\u5F79\u76EE\u3092\u4EFB\u3055\u308C\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u5FD9\u3057\u3055\u306B\u3001\u5B63\u7BC0\u3092\u898B\u843D\u3068\u3057\u305D\u3046\u306B\u306A\u3063\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u3088\u3046\u3084\u304F\u3001\u81EA\u5206\u306E\u3084\u308A\u65B9\u304C\u898B\u3048\u3066\u304D\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u3002\u4ECA\u5E74\u306E\u81EA\u5206\u306E\u4ED5\u4E8B\u3092\u3001\u5C11\u3057\u8A87\u3089\u3057\u304F\u601D\u3048\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u3046\u307E\u304F\u3044\u304B\u306A\u304B\u3063\u305F\u3002\u305D\u308C\u3067\u3082\u3001\u6BCE\u671D\u3061\u3083\u3093\u3068\u8D77\u304D\u305F\u3002"
+    - PartId: "arc_\u4ED5\u4E8B"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u4ED5\u4E8B\u3088\u308A\u3001\u4ED5\u4E8B\u5834\u306E\u4EBA\u305F\u3061\u306E\u3053\u3068\u304C\u597D\u304D\u306B\u306A\u3063\u3066\u3044\u305F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u5C0E\u5165"
+      Text: "1\u6708\u3002\u4ECA\u5E74\u306F\u597D\u304D\u306A\u3053\u3068\u3092\u5897\u3084\u305D\u3046\u3001\u3068\u3042\u306A\u305F\u306F\u6C7A\u3081\u305F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u6625"
+      Text: "<@\u6708>\u3002\u65B0\u3057\u3044\u697D\u3057\u307F\u304C\u3001\u3072\u3068\u3064\u898B\u3064\u304B\u3063\u305F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u590F"
+      Text: "<@\u6708>\u3002\u5922\u4E2D\u306B\u306A\u308A\u3059\u304E\u3066\u3001\u591C\u3075\u304B\u3057\u304C\u5897\u3048\u305F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u79CB"
+      Text: "<@\u6708>\u3002\u697D\u3057\u307F\u3092\u5206\u3051\u5408\u3048\u308B\u4EBA\u304C\u3067\u304D\u305F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u6210\u529F"
+      Text: "12\u6708\u3002\u3075\u308A\u304B\u3048\u308B\u3068\u3001\u697D\u3057\u304B\u3063\u305F\u3053\u3068\u3070\u304B\u308A\u304C\u6D6E\u304B\u3093\u3060\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u5931\u6557"
+      Text: "12\u6708\u3002\u5FD9\u3057\u304F\u3066\u3001\u601D\u3063\u305F\u307B\u3069\u697D\u3057\u3081\u306A\u304B\u3063\u305F\u3002\u6765\u5E74\u3053\u305D\u306F\u3002"
+    - PartId: "arc_\u697D\u3057\u307F"
+      Scene: "\u610F\u5916"
+      Text: "12\u6708\u3002\u3044\u3061\u3070\u3093\u697D\u3057\u304B\u3063\u305F\u306E\u306F\u3001\u4E88\u5B9A\u3057\u3066\u3044\u306A\u304B\u3063\u305F\u3053\u3068\u3060\u3063\u305F\u3002"
+    - PartId: "start_\u6625_01"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u98A8\u304C\u3001\u5C11\u3057\u3084\u308F\u3089\u304B\u304F\u306A\u3063\u305F\u3002"
+    - PartId: "start_\u6625_10\u4EE3"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u65B0\u3057\u3044\u6559\u5BA4\u306E\u7A93\u304B\u3089\u3001\u685C\u304C\u898B\u3048\u305F\u3002"
+    - PartId: "start_\u590F_01"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u8749\u306E\u58F0\u3067\u76EE\u304C\u899A\u3081\u308B\u671D\u304C\u5897\u3048\u305F\u3002"
+    - PartId: "start_\u79CB_01"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u98A8\u306E\u5302\u3044\u304C\u5909\u308F\u3063\u305F\u3002"
+    - PartId: "start_\u79CB_50"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u5EAD\u306E\u67FF\u304C\u3001\u4ECA\u5E74\u3082\u305F\u304F\u3055\u3093\u5B9F\u3063\u305F\u3002"
+    - PartId: "start_\u51AC_01"
+      Scene: "\u672C\u6587"
+      Text: "<@\u6708>\u3002\u5410\u304F\u606F\u304C\u767D\u304F\u306A\u3063\u305F\u3002\u4ECA\u5E74\u3082\u3001\u3042\u3068\u5C11\u3057\u3002"
+    - PartId: "link_\u6311\u6226_\u53CB\u60C5"
+      Scene: "\u672C\u6587"
+      Text: "\u305D\u306E\u6311\u6226\u3092\u3001\u305A\u3063\u3068\u898B\u3066\u3044\u305F\u4EBA\u304C\u3044\u305F\u3002\u300C\u304C\u3093\u3070\u3063\u3066\u308B\u306D\u300D\u3002"
+    - PartId: "link_\u65C5_\u697D\u3057\u307F"
+      Scene: "\u672C\u6587"
+      Text: "\u65C5\u5148\u3067\u8CB7\u3063\u305F\u304A\u307F\u3084\u3052\u3092\u3001\u6E21\u3057\u305F\u3044\u4EBA\u304C\u3044\u305F\u3002"
+    Fillers:
+    - Id: "start_\u6625_01"
+      Kind: 0
+      Seasons: 00000000
+      Ages: []
+      Weight: 10
+    - Id: "start_\u6625_10\u4EE3"
+      Kind: 0
+      Seasons: 00000000
+      Ages:
+      - "10\u4EE3"
+      Weight: 10
+    - Id: "start_\u590F_01"
+      Kind: 0
+      Seasons: 01000000
+      Ages: []
+      Weight: 10
+    - Id: "start_\u79CB_01"
+      Kind: 0
+      Seasons: 02000000
+      Ages: []
+      Weight: 10
+    - Id: "start_\u79CB_50"
+      Kind: 0
+      Seasons: 02000000
+      Ages:
+      - "50\u4EE3\u4EE5\u4E0A"
+      Weight: 10
+    - Id: "start_\u51AC_01"
+      Kind: 0
+      Seasons: 03000000
+      Ages: []
+      Weight: 10
+    Links:
+    - Id: "link_\u6311\u6226_\u53CB\u60C5"
+      ThemeA: "\u6311\u6226"
+      ThemeB: "\u53CB\u60C5"
+    - Id: "link_\u65C5_\u697D\u3057\u307F"
+      ThemeA: "\u65C5"
+      ThemeB: "\u697D\u3057\u307F"
+    PersonElements:
+    - Element: "\u5E74\u4EE3"
+      Value: "10\u4EE3"
+      Adjective: 
+      Weight: 10
+    - Element: "\u5E74\u4EE3"
+      Value: "20\u4EE3"
+      Adjective: 
+      Weight: 10
+    - Element: "\u5E74\u4EE3"
+      Value: "30\u4EE3"
+      Adjective: 
+      Weight: 10
+    - Element: "\u5E74\u4EE3"
+      Value: "40\u4EE3"
+      Adjective: 
+      Weight: 10
+    - Element: "\u5E74\u4EE3"
+      Value: "50\u4EE3\u4EE5\u4E0A"
+      Adjective: 
+      Weight: 10
+    - Element: "\u66AE\u3089\u3057"
+      Value: "\u3072\u3068\u308A"
+      Adjective: 
+      Weight: 10
+    - Element: "\u66AE\u3089\u3057"
+      Value: "\u5BB6\u65CF\u3068"
+      Adjective: 
+      Weight: 10
+    - Element: "\u66AE\u3089\u3057"
+      Value: "\u3075\u305F\u308A"
+      Adjective: 
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u771F\u9762\u76EE"
+      Adjective: "\u771F\u9762\u76EE\u306A"
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u306E\u3093\u3073\u308A"
+      Adjective: "\u306E\u3093\u3073\u308A\u5C4B\u306E"
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u5185\u6C17"
+      Adjective: "\u3072\u304B\u3048\u3081\u306A"
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u660E\u308B\u3044"
+      Adjective: "\u307E\u3076\u3057\u3044"
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u9811\u56FA"
+      Adjective: "\u9811\u56FA\u306A"
+      Weight: 10
+    - Element: "\u6027\u683C"
+      Value: "\u6C17\u307E\u3050\u308C"
+      Adjective: "\u6C17\u307E\u3050\u308C\u306A"
+      Weight: 10
+    - Element: "\u4F53\u529B"
+      Value: "\u3042\u308B"
+      Adjective: 
+      Weight: 10
+    - Element: "\u4F53\u529B"
+      Value: "\u3075\u3064\u3046"
+      Adjective: 
+      Weight: 20
+    - Element: "\u4F53\u529B"
+      Value: "\u5F31\u3044"
+      Adjective: 
+      Weight: 10
+    Headlines:
+    - Theme: "\u6311\u6226"
+      Result: 0
+      Text: "\u307E\u3063\u3059\u3050\u3001\u5742\u3092\u306E\u307C\u308A\u304D\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u6311\u6226"
+      Result: 1
+      Text: "\u5C4A\u304B\u306A\u304F\u3066\u3082\u3001\u8D70\u308A\u3064\u3065\u3051\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u6311\u6226"
+      Result: 2
+      Text: "\u8FF7\u3044\u306A\u304C\u3089\u3001\u8D70\u308A\u3064\u3065\u3051\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u53CB\u60C5"
+      Result: 0
+      Text: "\u96A3\u3067\u305A\u3063\u3068\u7B11\u3063\u3066\u3044\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u53CB\u60C5"
+      Result: 1
+      Text: "\u5C11\u3057\u9060\u304F\u306A\u3063\u3066\u3001\u5C11\u3057\u5927\u4EBA\u306B\u306A\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u53CB\u60C5"
+      Result: 2
+      Text: "\u53CB\u9054\u304C\u53CB\u9054\u3092\u9023\u308C\u3066\u304D\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u604B\u611B"
+      Result: 0
+      Text: "\u706F\u308A\u304C\u3072\u3068\u3064\u5897\u3048\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u604B\u611B"
+      Result: 1
+      Text: "\u597D\u304D\u306B\u306A\u308C\u3066\u3001\u3088\u304B\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u604B\u611B"
+      Result: 2
+      Text: "\u604B\u3088\u308A\u5148\u306B\u3001\u81EA\u5206\u3092\u597D\u304D\u306B\u306A\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u65C5"
+      Result: 0
+      Text: "\u5730\u56F3\u304C\u5370\u3067\u3044\u3063\u3071\u3044\u306B\u306A\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u65C5"
+      Result: 1
+      Text: "\u9060\u304F\u3078\u884C\u3051\u306A\u304B\u3063\u305F\u3001\u3067\u3082\u52D5\u3044\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u65C5"
+      Result: 2
+      Text: "\u3044\u3061\u3070\u3093\u306E\u65C5\u304C\u8FD1\u6240\u306B\u3042\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u4ED5\u4E8B"
+      Result: 0
+      Text: "\u80CC\u4E2D\u304C\u5C11\u3057\u5927\u304D\u304F\u306A\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u4ED5\u4E8B"
+      Result: 1
+      Text: "\u6BCE\u671D\u3001\u3061\u3083\u3093\u3068\u8D77\u304D\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u4ED5\u4E8B"
+      Result: 2
+      Text: "\u4ED5\u4E8B\u3088\u308A\u4EBA\u3092\u597D\u304D\u306B\u306A\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u697D\u3057\u307F"
+      Result: 0
+      Text: "\u597D\u304D\u306A\u3082\u306E\u306B\u56F2\u307E\u308C\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u697D\u3057\u307F"
+      Result: 1
+      Text: "\u697D\u3057\u307F\u3092\u6765\u5E74\u306B\u9810\u3051\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u697D\u3057\u307F"
+      Result: 2
+      Text: "\u4E88\u5B9A\u306E\u5916\u3067\u7B11\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u8B0E"
+      Result: 0
+      Text: "\u306A\u3093\u3060\u304B\u3046\u307E\u304F\u3044\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u8B0E"
+      Result: 1
+      Text: "\u305D\u308C\u3067\u3082\u3001\u60AA\u304F\u306A\u304B\u3063\u305F1\u5E74"
+      Weight: 10
+    - Theme: "\u8B0E"
+      Result: 2
+      Text: "\u601D\u3063\u3066\u3044\u305F\u306E\u3068\u3001\u305C\u3093\u305C\u3093\u9055\u3063\u305F1\u5E74"
+      Weight: 10
+    Titles:
+    - Theme: "\u6311\u6226"
+      Name: "\u6311\u6226\u8005"
+    - Theme: "\u53CB\u60C5"
+      Name: "\u53CB\u9054\u601D\u3044"
+    - Theme: "\u604B\u611B"
+      Name: "\u604B\u3059\u308B\u4EBA"
+    - Theme: "\u5BB6\u65CF"
+      Name: "\u5BB6\u65CF\u601D\u3044"
+    - Theme: "\u5225\u308C"
+      Name: "\u898B\u9001\u308B\u4EBA"
+    - Theme: "\u51FA\u4F1A\u3044"
+      Name: "\u3081\u3050\u308A\u5408\u3046\u4EBA"
+    - Theme: "\u59CB\u307E\u308A"
+      Name: "\u306F\u3058\u307E\u308A\u306E\u4EBA"
+    - Theme: "\u4ED5\u4E8B"
+      Name: "\u50CD\u304D\u8005"
+    - Theme: "\u5B66\u3073"
+      Name: "\u5B66\u3076\u4EBA"
+    - Theme: "\u5065\u5EB7"
+      Name: "\u304B\u3089\u3060\u601D\u3044"
+    - Theme: "\u304A\u91D1"
+      Name: "\u3084\u308A\u304F\u308A\u4E0A\u624B"
+    - Theme: "\u65C5"
+      Name: "\u65C5\u4EBA"
+    - Theme: "\u5FC3"
+      Name: "\u3084\u3055\u3057\u3044\u4EBA"
+    - Theme: "\u81EA\u7136"
+      Name: "\u98A8\u306E\u4EBA"
+    - Theme: "\u5E73\u548C"
+      Name: "\u304A\u3060\u3084\u304B\u306A\u4EBA"
+    - Theme: "\u8A66\u7DF4"
+      Name: "\u8CA0\u3051\u306A\u3044\u4EBA"
+    - Theme: "\u697D\u3057\u307F"
+      Name: "\u697D\u3057\u307F\u4E0A\u624B"
+    - Theme: "\u6210\u9577"
+      Name: "\u306E\u3073\u3056\u304B\u308A"
+    - Theme: "\u5909\u5316"
+      Name: "\u5909\u308F\u308A\u8005"
+    - Theme: "\u8B0E"
+      Name: "\u3075\u3057\u304E\u306A\u4EBA"
