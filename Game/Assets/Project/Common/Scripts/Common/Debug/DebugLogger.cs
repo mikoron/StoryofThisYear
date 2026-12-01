@@ -17,7 +17,7 @@ public class DebugLogger : MonoBehaviour
             if(_instance == null)
             {
                 // シーン内からEffectManagerを探す
-                _instance = FindFirstObjectByType<DebugLogger>();
+                _instance = FindAnyObjectByType<DebugLogger>();
 
                 // 存在しない場合は新しくGameObjectを作成
                 if(_instance == null)
@@ -48,7 +48,7 @@ public class DebugLogger : MonoBehaviour
 
     public static void Log(string message, LogType type = LogType.Log)
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
         Debug.Log(message); // Unity標準ログにも出す
         if(Instance != null)
         {
@@ -59,7 +59,7 @@ public class DebugLogger : MonoBehaviour
 
     void Awake()
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
         if(text == null || scrollRect == null)
         {
             CreateDebugUI(); // 開発時だけログ表示を生成する。
@@ -145,7 +145,7 @@ public class DebugLogger : MonoBehaviour
         fullLogList.Add($"[{type}] {message}");
     }
 
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEBUG
     // ゲームの実行が終えた際に発動するイベント
     void OnApplicationQuit()
     {
