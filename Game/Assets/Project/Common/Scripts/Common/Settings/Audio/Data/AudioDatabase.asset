@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0d0ab73e4a72a84c96650abe5083f98, type: 3}
+  m_Name: AudioDatabase
+  m_EditorClassIdentifier: 
+  bgmAssets:
+  - id: 10001
+    clip: {fileID: 8300000, guid: 09e1f21f76b8f1a4f9da566ee44372a0, type: 3}
+    type: 201
+  seAssets:
+  - id: 20001
+    clip: {fileID: 8300000, guid: 448414775fa550948acc8ceee01b9aa1, type: 3}
+    type: 301
+  - id: 20002
+    clip: {fileID: 8300000, guid: c504e427a8e75b842a3e41b62d6648cb, type: 3}
+    type: 301
+  - id: 20003
+    clip: {fileID: 8300000, guid: c5b1e4a6749145b44bd51061dde853b1, type: 3}
+    type: 301
+  - id: 20004
+    clip: {fileID: 8300000, guid: 1158a0498a2cddd43b24dc898831ca2e, type: 3}
+    type: 301
+  - id: 30901
+    clip: {fileID: 8300000, guid: c5b1e4a6749145b44bd51061dde853b1, type: 3}
+    type: 301
+  - id: 32001
+    clip: {fileID: 8300000, guid: 448414775fa550948acc8ceee01b9aa1, type: 3}
+    type: 301
+  - id: 32002
+    clip: {fileID: 8300000, guid: c504e427a8e75b842a3e41b62d6648cb, type: 3}
+    type: 301
+  - id: 32003
+    clip: {fileID: 8300000, guid: c5b1e4a6749145b44bd51061dde853b1, type: 3}
+    type: 301
+  - id: 32004
+    clip: {fileID: 8300000, guid: e29b3ba167e8a7e44884b14e81185629, type: 3}
+    type: 301
+  - id: 32005
+    clip: {fileID: 8300000, guid: 2e88d16f026c2df40873ef68a127f558, type: 3}
+    type: 301
+  - id: 32006
+    clip: {fileID: 8300000, guid: e1cd467844628c54887831f867d07038, type: 3}
+    type: 301
+  - id: 32007
+    clip: {fileID: 8300000, guid: d3203db7ee55cc24eba9e483e54340c0, type: 3}
+    type: 301
+  - id: 32008
+    clip: {fileID: 8300000, guid: ad4b3ec81d3316b44ac1ea90e3f306ab, type: 3}
+    type: 301
+  - id: 32009
+    clip: {fileID: 8300000, guid: 3eff32c1a1e7d05468253358a14bd824, type: 3}
+    type: 301
+  - id: 32010
+    clip: {fileID: 8300000, guid: a57f45c2d7f733147ab5b96d22c58f51, type: 3}
+    type: 301

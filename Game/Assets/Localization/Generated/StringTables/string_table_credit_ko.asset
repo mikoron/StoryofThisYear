@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: string_table_credit_ko
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: ko
+  m_SharedData: {fileID: 11400000, guid: 70bab55d232740f4b9a9e82528c527b5, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 513761280
+    m_Localized: 
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732800
+    m_Localized: "\uC81C\uC791"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732801
+    m_Localized: "\uD06C\uB808\uB527"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732802
+    m_Localized: "\uAE30\uD68D/\uC81C\uC791"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927104
+    m_Localized: "\uC2A4\uD398\uC15C \uB561\uC2A4"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927105
+    m_Localized: Assets
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927106
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: string_table_credit Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: string_table_credit
+  m_TableCollectionNameGuidString: 70bab55d232740f4b9a9e82528c527b5
+  m_Entries:
+  - m_Id: 513761280
+    m_Key: KEY_CREDIT_NONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732800
+    m_Key: KEY_CREDIT_CREATOR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732801
+    m_Key: KEY_CREDIT_CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 534732802
+    m_Key: KEY_CREDIT_MY_PROFILE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927104
+    m_Key: KEY_CREDIT_TEXT_SPECIAL_THANKS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927105
+    m_Key: KEY_CREDIT_TEXT_ASSET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 538927106
+    m_Key: KEY_CREDIT_TEXT_MUSIC
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4154171657808773410
+  references:
+    version: 2
+    RefIds:
+    - rid: 4154171657808773410
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1783252589611

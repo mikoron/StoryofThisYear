@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-zh-cn
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-zh-cn
+  m_GUID: 025328b1a1bbe6a41a08bd634c27aff5
+  m_SerializeEntries:
+  - m_GUID: 9e85e48bb3c9dcb43aacca7781b388a3
+    m_Address: string_table_ws_zh-cn
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-cn
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7fd8254e7c9e5947b8343a659f6ef5d
+    m_Address: string_table_common_zh-cn
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-cn
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afd12fefcb5856a4a8c3014d79782ea7
+    m_Address: string_table_credit_zh-cn
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-cn
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: bfa2c4156e17c284bbbf5795b923febf, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d20a0ba5ec539424f8e2421990a77207, type: 2}
+    - {fileID: 11400000, guid: 3f88cb98dc6bb2440b2f4b0bfbd70dfa, type: 2}

@@ -1,0 +1,320 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: string_table_ws Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: string_table_ws
+  m_TableCollectionNameGuidString: 40566ebaa09e49a4da33a04d48fe94ea
+  m_Entries:
+  - m_Id: 404709376
+    m_Key: KEY_WS_NONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152896
+    m_Key: KEY_WS_START_GUIDE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152897
+    m_Key: KEY_WS_ANSWER_CORRECT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152898
+    m_Key: KEY_WS_ANSWER_COMBO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152899
+    m_Key: KEY_WS_ANSWER_WRONG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152900
+    m_Key: KEY_WS_ANSWER_LIMIT_REACHED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152901
+    m_Key: KEY_WS_ANSWER_FAILURE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152902
+    m_Key: KEY_WS_HINT_FORMAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152903
+    m_Key: KEY_WS_HINT_HIRAGANA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743635152904
+    m_Key: KEY_WS_HINT_KATAKANA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347200
+    m_Key: KEY_WS_HINT_KANJI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347201
+    m_Key: KEY_WS_PROGRESS_FORMAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347202
+    m_Key: KEY_WS_RESULT_CLEAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347203
+    m_Key: KEY_WS_RESULT_GAMEOVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347204
+    m_Key: KEY_WS_RESULT_PLAY_TIME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347205
+    m_Key: KEY_WS_RESULT_ACCURACY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347206
+    m_Key: KEY_WS_RESULT_CORRECT_COUNT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347207
+    m_Key: KEY_WS_RESULT_SCORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347208
+    m_Key: KEY_WS_BUTTON_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7743639347209
+    m_Key: KEY_WS_BUTTON_RETRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 750316611919872
+    m_Key: KEY_WS_BUTTON_PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856367165440
+    m_Key: KEY_WS_MODE_SELECT_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719872
+    m_Key: KEY_WS_MODE_SELECT_DIFFICULTY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719873
+    m_Key: KEY_WS_MODE_SELECT_QUESTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719874
+    m_Key: KEY_WS_MODE_SELECT_TIME_LIMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719875
+    m_Key: KEY_WS_MODE_SELECT_LIVES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719876
+    m_Key: KEY_WS_MODE_SELECT_ANSWER_LIMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719877
+    m_Key: KEY_WS_MODE_SELECT_RESET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719878
+    m_Key: KEY_WS_MODE_SELECT_START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719879
+    m_Key: KEY_WS_DIFFICULTY_EASY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719880
+    m_Key: KEY_WS_DIFFICULTY_NORMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719881
+    m_Key: KEY_WS_DIFFICULTY_HARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719882
+    m_Key: KEY_WS_DIFFICULTY_RANDOM
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719883
+    m_Key: KEY_WS_QUESTION_COUNT_FORMAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719884
+    m_Key: KEY_WS_TIME_MINUTES_FORMAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719885
+    m_Key: KEY_WS_ANSWER_COUNT_FORMAT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1127856400719886
+    m_Key: KEY_WS_UNLIMITED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1454935835107328
+    m_Key: KEY_WS_FLAG_LIMIT_REACHED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241045520384
+    m_Key: KEY_WS_DIFFICULTY_EXPERT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241074880512
+    m_Key: KEY_WS_DIFFICULTY_RANDOM_HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241074880513
+    m_Key: KEY_WS_DIFFICULTY_EASY_HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241074880514
+    m_Key: KEY_WS_DIFFICULTY_NORMAL_HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241074880515
+    m_Key: KEY_WS_DIFFICULTY_HARD_HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514241074880516
+    m_Key: KEY_WS_DIFFICULTY_EXPERT_HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1805704778178560
+    m_Key: KEY_WS_MODE_NO_QUESTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1843346068692992
+    m_Key: KEY_WS_MODE_SELECT_MODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042095980544
+    m_Key: KEY_WS_TUTORIAL_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146368
+    m_Key: KEY_WS_TUTORIAL_MISSION_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146369
+    m_Key: KEY_WS_TUTORIAL_BUTTON_TRY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146370
+    m_Key: KEY_WS_TUTORIAL_BUTTON_CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146371
+    m_Key: KEY_WS_TUTORIAL_BUTTON_EXPERIENCE_MINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146372
+    m_Key: KEY_WS_TUTORIAL_BUTTON_FINISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146373
+    m_Key: KEY_WS_TUTORIAL_BUTTON_PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146374
+    m_Key: KEY_WS_TUTORIAL_INTRO_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146375
+    m_Key: KEY_WS_TUTORIAL_INTRO_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146376
+    m_Key: KEY_WS_TUTORIAL_NUMBERS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146377
+    m_Key: KEY_WS_TUTORIAL_NUMBERS_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146378
+    m_Key: KEY_WS_TUTORIAL_FLAGS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146379
+    m_Key: KEY_WS_TUTORIAL_FLAGS_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146380
+    m_Key: KEY_WS_TUTORIAL_MINE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146381
+    m_Key: KEY_WS_TUTORIAL_MINE_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146382
+    m_Key: KEY_WS_TUTORIAL_PRACTICE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146383
+    m_Key: KEY_WS_TUTORIAL_PRACTICE_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146384
+    m_Key: KEY_WS_TUTORIAL_COMPLETE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146385
+    m_Key: KEY_WS_TUTORIAL_COMPLETE_BODY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146386
+    m_Key: KEY_WS_TUTORIAL_MISSION_OPEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146387
+    m_Key: KEY_WS_TUTORIAL_MISSION_FLAG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042121146388
+    m_Key: KEY_WS_TUTORIAL_MISSION_MINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042125340672
+    m_Key: KEY_WS_TUTORIAL_MISSION_PRACTICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042125340673
+    m_Key: KEY_WS_TUTORIAL_INSTRUCTION_OPEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042125340674
+    m_Key: KEY_WS_TUTORIAL_INSTRUCTION_FLAG
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042125340675
+    m_Key: KEY_WS_TUTORIAL_INSTRUCTION_MINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3243042125340676
+    m_Key: KEY_WS_TUTORIAL_INSTRUCTION_PRACTICE
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 6721172154698694744
+  references:
+    version: 2
+    RefIds:
+    - rid: 6721172154698694744
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1792674527351

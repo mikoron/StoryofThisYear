@@ -1,0 +1,28 @@
+NONE = 0,   // なし
+
+// BGM
+BGM_TITLE    = 10001,       // タイトル
+
+// SE
+
+// ボタン関係
+SE_BLOCK_01,            	// 削除される音「パッ」
+SE_BLOCK_02,                    // 配置「カチッ」
+SE_BLOCK_03,                    // 回転「カコッ」
+SE_BLOCK_04,                    // 保管入力「カコッ」低め
+SE_BLOCK_05,                    // ドラッグ「ポッ」
+SE_SP_BLOCK_01,                 // ひらめく2
+SE_SP_BLOCK_02,                 // シャキーン1
+
+// ボタン
+SE_DECISE,               	// 決定ボタンを押す22
+SE_CANCEL,                      // 決定ボタンを押す50
+SE_SCENE_CHANGE,                // 決定ボタンを押す42
+SE_DISABLED,                    // 決定ボタンを押す48
+
+// スコア周り
+SE_SCORE_01,            	// レベルアップ「ピコッ」
+
+// チュートリアル
+TUTO_RESCUE_MOVE,		// 救済演出 移動
+TUTO_RESCUE_BLOCK_CLEAR,	// 救済演出 ブロッククリア
